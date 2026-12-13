@@ -1,1 +1,2 @@
-require('fs').writeFileSync('/output/'+require('fs').readdirSync('/input')[0].slice(0,-2)+'out',`${require('fs').readFileSync('/input/'+require('fs').readdirSync('/input')[0])}`.replace(/.+\n/,'').replace(/(.)\1*/g,m=>m.length+m[0]))
+require('fs').writeFileSync('/output/'+require('fs').readdirSync('/input')[0].slice(0,-2)+'out',
+`${require('fs').readFileSync('/input/'+require('fs').readdirSync('/input')[0])}`.replace(/.+\n/,"").replace(/(.)\1*/g,m=>m.length+m[0]))
